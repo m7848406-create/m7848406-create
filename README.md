@@ -1,16 +1,32 @@
-## Hi there 👋
+Hi, I'm Swati Manjunath Kyatannanavar 👋
 
-<!--
-**m7848406-create/m7848406-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student
 
-Here are some ideas to get you started:
+👩‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Passionate about programming and technology.
+- Interested in software development.
+- Continuously learning and improving my technical skills.
+
+💻 Programming Languages
+
+- C
+- C++
+- Python
+- Java (Learning)
+
+🎯 Current Goals
+
+- Improving Data Structures and Algorithms.
+- Practising problem-solving.
+- Building practical projects.
+- Preparing for software development opportunities.
+
+🛠️ Tools & Technologies
+
+- Git & GitHub
+- VS Code
+
+🌱 Learning Journey
+
+Learning something new every day and growing as a developer!
