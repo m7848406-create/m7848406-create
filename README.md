@@ -53,3 +53,16 @@ Learning something new every day and growing as a developer!
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=m7848406-create&layout=compact&theme=tokyonight)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+<a href="https://www.linkedin.com/in/swati-manjunath-kyatannanavar-b31b93384/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="https://m7848406-create.github.io/" target="_blank">
+<img src="https://img.shields.io/badge/Portfolio-Visit-ff69b4?style=for-the-badge&logo=google-chrome&logoColor=white" />
+</a>
+</p>
